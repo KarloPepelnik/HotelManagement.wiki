@@ -1,37 +1,4 @@
-SVEUČILIŠTE U ZAGREBU
-FAKULTET ORGANIZACIJE I INFORMATIKE
-V A R A Ž D I N
-Karlo Pepelnik
-Upravljanje baze podataka hotela
-SEMINARSKI RAD
-Varaždin, 2021.
-SVEUČILIŠTE U ZAGREBU
-FAKULTET ORGANIZACIJE I INFORMATIKE
-V A R A Ž D I N
-Karlo Pepelnik
-JMBAG: 0016135265
-Studij: Poslovni sustavi
-Upravljanje baze podataka hotela
-SEMINARSKI RAD
-Mentorica:
-mag.inf. Snježana Križanić
-Varaždin, siječanj 2021.
-iii
-Karlo Pepelnik
-Izjava o izvornosti
-Izjavljujem da je moj završni/diplomski rad izvorni rezultat mojeg rada te da se u izradi istoga
-nisam koristio drugim izvorima osim onima koji su u njemu navedeni. Za izradu rada su
-korištene etički prikladne i prihvatljive metode i tehnike rada.
- Autor potvrdio prihvaćanjem odredbi u sustavu FOI-radovi
-_______________________________________________________________________
-iv
-Sadržaj
-Uvod...................................................................................................................................... 1
-Baza podataka ...................................................................................................................... 2
-Aplikacijska domena.............................................................................................................10
-Zaključak..............................................................................................................................14
-1
-Uvod
+
 U svakom poslovnom sustavu se nalazi veći ili manji broj podataka koji zahtjevaju pohranu,
 obradu ili prosljeđivanje. Iznimka tome nije niti hotelski sustav, koji od svojih početaka zahtjeva
 pamćenje velikog broja podataka i njihovo obrađivanje. U početku se sve radilo ručno, pisano
@@ -48,9 +15,12 @@ trebao biti PhpMyAdmin MySQL, ali je zbog problema u povezivanju sa razvojnim al
 dogovoru sa profesoricom promjenjen u MS Azure. Zahvaljujući tome se ostvarila odlična
 interakcija između razvojnog alata i SQL servera, pošto su oboje u vlasništvu kompanije
 Microsoft.
+
 Programski alat korišten za izradu aplikacije jest IntelliJ IDEA Ultimate od kompanije JetBrains,
 čiju licencu sam iskoristio u sklopu njihovog studentskog paketa, u kojem dolazi i DataGrip
 korišten na laboratorijskim vježbama. Aplikacija je izrađena u programskom jeziku Java.
+
+
 2
 Baza podataka
 Za početak pogledajmo ERA model, odnosno model entiteta, relacija i atributa, koji je generiran
@@ -60,6 +30,8 @@ programskom jeziku C#. Nasreću, od korisnika se ne zahtjeva nikakvo znanje tog 
 se radi o gotovoj aplikaciji. Item iz kataloga Visual C#-a koji koristimo jest ADO.NET Entitiy
 Data Model, kojeg odaberemo i zatim uzmemo shemu, server ili pojedine tablice koje želimo
 generirati u svoj ERA model.
+
+
 3
 Prvenstveno je za potrebe prototipa projekta ERA model napravljen u draw.io alatu.
 Radi lakše preglednosti, sve tablice i njihove atribute ćemo uvesti u jednu grafičku tablicu ovdje
